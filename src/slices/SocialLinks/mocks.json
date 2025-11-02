@@ -1,0 +1,23 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"icon": {
+				"__TYPE__": "FieldContent",
+				"value": "twitter",
+				"type": "Select"
+			},
+			"url": {
+				"__TYPE__": "LinkContent",
+				"key": "88c1c44a-bd64-4272-898e-c6e327f1ae5e",
+				"value": {
+					"__TYPE__": "ExternalLink",
+					"url": "http://google.com",
+					"text": "clock"
+				}
+			}
+		},
+		"items": []
+	}
+]

@@ -1,0 +1,66 @@
+{
+  "id": "profile_header",
+  "type": "SharedSlice",
+  "name": "ProfileHeader",
+  "description": "ProfileHeader",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "...",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "nome": {
+          "type": "Text",
+          "config": {
+            "label": "Nome",
+            "placeholder": ""
+          }
+        },
+        "posicao": {
+          "type": "Text",
+          "config": {
+            "label": "Posição",
+            "placeholder": ""
+          }
+        },
+        "local": {
+          "type": "Text",
+          "config": {
+            "label": "Local",
+            "placeholder": ""
+          }
+        },
+        "bio": {
+          "type": "Text",
+          "config": {
+            "label": "Bio",
+            "placeholder": ""
+          }
+        },
+        "website": {
+          "type": "Link",
+          "config": {
+            "label": "Website / Principal Link",
+            "placeholder": "",
+            "select": null,
+            "allowTargetBlank": true,
+            "allowText": true,
+            "repeat": false
+          }
+        },
+        "avatar": {
+          "type": "Image",
+          "config": {
+            "label": "Avatar",
+            "constraint": {},
+            "thumbnails": []
+          }
+        }
+      },
+      "items": {}
+    }
+  ]
+}
